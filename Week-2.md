@@ -20,3 +20,4 @@ Wat wil ik te weten komen?
 
 * Wilt u op deze manier ook kunnen plakken?
 
+* Zou u liever per regel kunnen kopiëren of gelijk een heel stuk tekst?
