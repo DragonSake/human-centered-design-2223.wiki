@@ -28,12 +28,6 @@ Ontwerp een manier om met spraak en tekentablet tekst te navigeren, selecteren, 
 
 ***
 
-### Opmerkingen
-
-In openbare ruimtes is de spraak slecht detecteerbaar. 
-
-***
-
 ### Interview vragen
 
 - Wat voor tekentablet gebruikt u?
@@ -73,6 +67,12 @@ Als het gelijk kan worden gebruikt met spraak is handig.
 Geen dubbelklik
 
 Slepen is lastig
+
+***
+
+### Opmerkingen
+
+In openbare ruimtes is de spraak slecht detecteerbaar.
 
 ***
 
