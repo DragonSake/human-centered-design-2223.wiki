@@ -1,4 +1,4 @@
-# Woensdag 19 april 2023
+# Woensdag 19 april 2023 - vrijdag 21 april 2023
 
 ### Introductie Nicolette
 
