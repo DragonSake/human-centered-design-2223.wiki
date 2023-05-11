@@ -1,6 +1,6 @@
 # Woensdag 19 april 2023 - vrijdag 21 april 2023
 
-### Introductie Nicolette
+## Introductie Nicolette
 
 Nicolette kan beperkt gebruik maken van haar ledematen. 
 
@@ -20,7 +20,7 @@ Ook is ze gepassioneerd door de natuur.
 
 ***
 
-### Opdracht
+## Opdracht
 
 Voor haar werk leest en deelt Nicolette veel stukken tekst op o.a. de website van de gemeente. 
 
@@ -32,7 +32,7 @@ Ontwerp een manier om met spraak en tekentablet tekst te navigeren, selecteren, 
 
 ***
 
-### Interview vragen
+## Interview vragen
 
 - Wat voor tekentablet gebruikt u?
 
@@ -44,7 +44,7 @@ Ontwerp een manier om met spraak en tekentablet tekst te navigeren, selecteren, 
 
 ***
 
-### Aantekeningen
+## Aantekeningen gesprek en testen
 
 Niet meer kunnen voelen bij de armen en benen (warm/koud)
 
@@ -74,13 +74,13 @@ Slepen is lastig
 
 ***
 
-### Opmerkingen
+## Opmerkingen gesprek en testen
 
 In openbare ruimtes is de spraak slecht detecteerbaar.
 
 ***
 
-### Concepten
+## Concepten
 
 - 1 knop voor copy 1 knop voor paste, ipv ctrl+c en ctrl+v
 
@@ -90,7 +90,7 @@ In openbare ruimtes is de spraak slecht detecteerbaar.
 
 ***
 
-Concept 1
+### Concept 1
 
 Het concept met 1 knop voor copy 1 knop voor paste wou ik het OSU! toetsenbord van Quenten lenen,
 
@@ -100,7 +100,7 @@ Voor dit toetsbord kan je een software downloaden, alleen was de vraag wat de na
 
 ***
 
-Concept 2
+### Concept 2
 
 Dit concept heb ik laten vallen, omdat tijdens het testen werkte de spraak niet.
 
@@ -110,7 +110,7 @@ Spraak is makkelijk te doen thuis, maar niet buiten.
 
 ***
 
-Concept 3
+### Concept 3
 
 Ik besloot te gaan voor het concept met de buttons voor copy en pasten.
 
