@@ -44,7 +44,7 @@ Ontwerp een manier om met spraak en tekentablet tekst te navigeren, selecteren, 
 
 ***
 
-### Aantekeningen
+### Aantekeningen van het testen
 
 Niet meer kunnen voelen bij de armen en benen (warm/koud)
 
