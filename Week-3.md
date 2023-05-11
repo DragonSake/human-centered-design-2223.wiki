@@ -26,6 +26,8 @@ De paste button is op dezelfde manier te bedienen als de copy button, door midde
 
 Alleen je moet nog steeds permission geven om te kunnen plakken, dat komt doordat de browser user privacy prioriteren.
 
+***
+
 ### Screenshots
 
 ![screencapture-dragonsake-github-io-human-centered-design-2223-index-html-2023-05-11-18_55_20](https://github.com/DragonSake/human-centered-design-2223/assets/40611000/b39a7287-1bf3-47b1-861b-a21935b857e4)
