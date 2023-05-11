@@ -80,7 +80,7 @@ In openbare ruimtes is de spraak slecht detecteerbaar.
 
 ***
 
-### Ideeën
+### Concepten
 - 1 knop voor copy 1 knop voor paste, ipv ctrl+c en ctrl+v
 
 - Soort extensie dat elke regel een nummer geeft en dat je met spraak de zin kan selecteren en dan copy pasten.
