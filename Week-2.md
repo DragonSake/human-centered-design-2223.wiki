@@ -6,7 +6,17 @@ Voor het prototype heb ik 2 buttons voor het omhoog en omlaag scrollen op pagina
 
 Voor het testen wil ik kijken wat zij fijner vind om te scrollen, klikken of hoveren.
 
+Daarnaast heb ik nog een button gemaakt waardoor zij de tekst kan kopiëren en een textarea om te kunnen testen of het kopiëren is gelukt
 
+***
+
+### Screenshot
+
+![screencapture-dragonsake-github-io-human-centered-design-2223-2023-05-11-17_29_09](https://github.com/DragonSake/human-centered-design-2223/assets/40611000/39daafdf-f102-4a86-989d-eab403df235f)
+
+***
+
+### Code
 
 ```HTML
 <body>
@@ -119,7 +129,7 @@ https://www.freecodecamp.org/news/copy-text-to-clipboard-javascript/
 
 ***
 
-### Testplan
+## Testplan
 
 Wat wil ik te weten komen?
 
@@ -139,7 +149,7 @@ Wat wil ik te weten komen?
 
 ***
 
-### Aantekeningen
+## Aantekeningen
 
 Nicolette wil helemaal niet hoeven scrollen, ze heeft letterlijk gezegd "ik wil helemaal niet scrollen."
 
