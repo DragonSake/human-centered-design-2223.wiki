@@ -96,7 +96,7 @@ Om iets te plakken uit clipboard, moet je permission geven
 
 Het concept met 1 knop voor copy 1 knop voor paste wou ik het OSU! toetsenbord van Quenten lenen,
 
-het is een toetsenbord met in totaal 2 knoppen voor de "z" en "x."
+het is een toetsenbord met in totaal 2 knoppen voor de "z" en "x".
 
 Voor dit toetsbord kan je een software downloaden, alleen was de vraag wat de naam ervan is en of ik zelf kon instellen wat deze toetsen deden.
 
