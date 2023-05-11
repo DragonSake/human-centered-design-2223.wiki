@@ -14,7 +14,17 @@
 
 ## Vernieuwde website
 
+Lorem Ipsum is veranderd naar een verhaal die ik op internet heb gevonden.
 
+Ze wilde niet lang scrollen dus, heb ik het verhaal in stukjes geknipt.
+
+De scroll buttons zitten er nog steeds, maar dan op een iets hogere plek waardoor ze sneller bediend kunnen worden en 
+
+sneller gezien kunnen worden.
+
+De paste button is op dezelfde manier te bedienen als de copy button, door middel van een klik.
+
+Alleen je moet nog steeds permission geven om te kunnen plakken, dat komt doordat de browser user privacy prioriteren.
 
 ### Screenshots
 
@@ -136,3 +146,7 @@ function paste() {
 * Verhaaltje https://storiestogrowby.org/story/girl-the-puma/
 
 * Plakken van tekst https://web.dev/patterns/clipboard/paste-text/
+
+* Kleurenpallet van TikTok
+
+![image](https://github.com/DragonSake/human-centered-design-2223/assets/40611000/7ac053ae-406c-4e94-b6f6-200feb59cf79)
