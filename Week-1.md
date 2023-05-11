@@ -4,9 +4,13 @@
 
 Nicolette kan beperkt gebruik maken van haar ledematen. 
 
-Ze gebruikt een rolstoel om zich te verplaatsen, en op haar computer maakt ze gebruik van spraaksoftware en een tekentablet in plaats van een muis. 
+Ze gebruikt een rolstoel om zich te verplaatsen.
 
-Dit maakt navigeren lastig omdat ze geen snelkoppelingen kan gebruiken. Nicolette houdt zich veel bezig met toegankelijkheid. 
+Op haar computer maakt ze gebruik van spraaksoftware en een tekentablet in plaats van een muis. 
+
+Dit maakt navigeren lastig omdat ze geen snelkoppelingen kan gebruiken. 
+
+Nicolette houdt zich veel bezig met toegankelijkheid. 
 
 Daarnaast organiseerd ze veel voor de buurt en voor andere vrijwilligers. 
 
