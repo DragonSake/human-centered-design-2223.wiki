@@ -149,6 +149,13 @@ Wat wil ik te weten komen?
 
 ***
 
+## Testen
+![image](https://github.com/DragonSake/human-centered-design-2223/assets/40611000/9a7f4d13-aedf-4f03-a880-a882b82be5b8)
+
+Video: https://youtu.be/Zbw-aqEA5As
+
+***
+
 ## Aantekeningen
 
 Nicolette wil helemaal niet hoeven scrollen, ze heeft letterlijk gezegd "ik wil helemaal niet scrollen."
@@ -164,4 +171,3 @@ dan kan ze zelf beter bepalen wanneer ze de scroll wil stoppen.
 Ze wil op dezelfde manier kunnen plakken als kopiëren en dat is door middel van een klik.
 
 Tekst is Lorem Ipsum
-
