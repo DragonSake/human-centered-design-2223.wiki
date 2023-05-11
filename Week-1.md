@@ -87,3 +87,12 @@ In openbare ruimtes is de spraak slecht detecteerbaar.
 - Soort extensie dat elke regel een nummer geeft en dat je met spraak de zin kan selecteren en dan copy pasten.
 
 - Online knoppen voor copy en pasten.
+
+***
+
+Concept 1
+
+Het concept met 1 knop voor copy 1 knop voor paste wou ik het OSU! toetsenbord van Quenten lenen,
+
+het is een toetsenbord met in totaal 2 knoppen voor de "z" en "x."
+
