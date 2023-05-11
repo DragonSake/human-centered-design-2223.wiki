@@ -1,14 +1,6 @@
 # Woensdag 26 april 2023 - vrijdag 28 april 2023
 
-### Bron
-
-Deze bron heb ik gebruikt voor het kopiëren van de tekst op de website. 
-
-https://www.freecodecamp.org/news/copy-text-to-clipboard-javascript/
-
-***
-
-### Website
+## Website
 
 Voor het prototype heb ik 2 buttons voor het omhoog en omlaag scrollen op pagina.
 
@@ -116,6 +108,14 @@ const copyContent = async () => {
     copyText.innerText = "Copied to clipboard!";
 }
 ```
+
+***
+
+### Bron
+
+Deze bron heb ik gebruikt voor het kopiëren van de tekst op de website. 
+
+https://www.freecodecamp.org/news/copy-text-to-clipboard-javascript/
 
 ***
 
