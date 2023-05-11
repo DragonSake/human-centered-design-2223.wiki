@@ -44,7 +44,7 @@ Ontwerp een manier om met spraak en tekentablet tekst te navigeren, selecteren, 
 
 ***
 
-### Aantekeningen van het testen
+### Aantekeningen
 
 Niet meer kunnen voelen bij de armen en benen (warm/koud)
 
@@ -96,3 +96,22 @@ Het concept met 1 knop voor copy 1 knop voor paste wou ik het OSU! toetsenbord v
 
 het is een toetsenbord met in totaal 2 knoppen voor de "z" en "x."
 
+Voor dit toetsbord kan je een software downloaden, alleen was de vraag wat de naam ervan is en of ik zelf kon instellen wat deze toetsen deden.
+
+***
+
+Concept 2
+
+Dit concept heb ik laten vallen, omdat tijdens het testen werkte de spraak niet.
+
+Ik vermoed dat het slecht detecteerbaar was, omdat we in een "openbare ruimte" zaten waar klasgenoten achter ons ook zaten te praten.
+
+Spraak is makkelijk te doen thuis, maar niet buiten.
+
+***
+
+Concept 3
+
+Ik besloot te gaan voor het concept met de buttons voor copy en pasten.
+
+Ik zag hier geen nadelen en besloot het prototype hiervan uit te werken.
