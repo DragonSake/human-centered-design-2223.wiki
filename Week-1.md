@@ -76,7 +76,9 @@ Slepen is lastig
 
 ## Opmerkingen gesprek en testen
 
-In openbare ruimtes is de spraak slecht detecteerbaar.
+In openbare ruimtes is de spraak slecht detecteerbaar
+
+Om iets te plakken uit clipboard, moet je permission geven
 
 ***
 
