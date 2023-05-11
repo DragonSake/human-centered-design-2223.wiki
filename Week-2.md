@@ -10,6 +10,12 @@ https://www.freecodecamp.org/news/copy-text-to-clipboard-javascript/
 
 ### Website
 
+Voor het prototype heb ik 2 buttons voor het omhoog en omlaag scrollen op pagina.
+
+Voor het testen wil ik kijken wat zij fijner vind om te scrollen, klikken of hoveren.
+
+
+
 ```HTML
 <body>
   <main>
@@ -100,6 +106,15 @@ document.getElementById('down-button').addEventListener('mouseover', function ()
         behavior: 'smooth'
     });
 });
+
+let text = document.getElementById('myText').innerHTML;
+
+const copyContent = async () => {
+    await navigator.clipboard.writeText(text);
+    
+    var copyText = document.getElementById("copyText");
+    copyText.innerText = "Copied to clipboard!";
+}
 ```
 
 ***
